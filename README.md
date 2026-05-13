@@ -27,4 +27,4 @@ Infraestrutura: Administração de Linux (Ubuntu/Debian) e servidores NGINX/Apac
 🔓 Testes de intrusão e análise de vulnerabilidades.
 
 📫 Como me encontrar:
-LinkedIn
+LinkedIn: www.linkedin.com/in/matheus-medeiros-cyber
